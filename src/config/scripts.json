@@ -1,0 +1,28 @@
+{
+    "scripts": {
+        "1": {
+            "pythonPath": "C:/Users/Rupesh/AppData/Local/Microsoft/WindowsApps/python3.13.exe",
+            "scriptPath": "c:/Users/Rupesh/Projects/GUI_VITE_REACT/src/python/main.py"
+        },
+        "2": {
+            "pythonPath": "C:/Users/Rupesh/AppData/Local/Microsoft/WindowsApps/python3.13.exe",
+            "scriptPath": "c:/Users/Rupesh/Projects/GUI_VITE_REACT/src/python/two.py"
+        },
+        "3": {
+            "pythonPath": "C:/Users/Rupesh/AppData/Local/Microsoft/WindowsApps/python3.13.exe",
+            "scriptPath": "c:/Users/Rupesh/Projects/GUI_VITE_REACT/src/python/three.py"
+        },
+        "4": {
+            "pythonPath": "C:/Users/Rupesh/AppData/Local/Microsoft/WindowsApps/python3.13.exe",
+            "scriptPath": "c:/Users/Rupesh/Projects/GUI_VITE_REACT/src/python/three.py"
+        },
+        "5": {
+            "pythonPath": "C:/Users/Rupesh/AppData/Local/Microsoft/WindowsApps/python3.13.exe",
+            "scriptPath": "c:/Users/Rupesh/Projects/GUI_VITE_REACT/src/python/fourth.py"
+        },
+        "6": {
+            "pythonPath": "C:/Users/Rupesh/AppData/Local/Microsoft/WindowsApps/python3.13.exe",
+            "scriptPath": "c:/Users/Rupesh/Projects/GUI_VITE_REACT/src/python/fourth.py"
+        }
+    }
+} 
